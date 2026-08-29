@@ -1,0 +1,441 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.header {
+    width: 100%;
+    min-height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 6%;
+
+    background: #111;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-titulo h1 {
+    font-size: 26px;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #2563eb;
+}
+
+
+/* ========================================
+   TELA INICIAL
+======================================== */
+
+
+ .inicio {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background: #111827;
+
+    color: white;
+}
+
+
+.inicio-conteudo {
+    width: 100%;
+    max-width: 700px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* LOGO */
+
+.logo-principal {
+    width: 320px;
+    max-width: 80%;
+
+    height: auto;
+
+    display: block;
+
+    margin-bottom: 25px;
+}
+
+
+/* TÍTULO */
+
+.inicio h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* BOTÃO */
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background: #2563eb;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   CADASTRO
+======================================== */
+
+.cadastro {
+    width: 90%;
+    max-width: 900px;
+
+    margin: 50px auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cadastro h2,
+.pessoas h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   FIELDSET
+======================================== */
+
+fieldset {
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+}
+
+legend {
+    padding: 0 10px;
+
+    font-weight: bold;
+
+    color: #2563eb;
+}
+
+
+/* ========================================
+   CAMPOS
+======================================== */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 18px;
+}
+
+.campo label {
+    margin-bottom: 7px;
+
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #2563eb;
+}
+
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.acoes {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+.btn-cancelar,
+.btn-salvar {
+    border: none;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    background: #ddd;
+    color: #222;
+}
+
+.btn-salvar {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-salvar:hover {
+    background: #1d4ed8;
+}
+
+
+/* ========================================
+   PESSOAS
+======================================== */
+
+.pessoas {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================================
+   PESQUISA
+======================================== */
+
+.pesquisa {
+    margin-bottom: 25px;
+}
+
+.pesquisa label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+.pesquisa input {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   TABELA
+======================================== */
+
+.tabela-container {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: left;
+}
+
+th {
+    background: #111;
+    color: white;
+}
+
+td button {
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    margin-right: 8px;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    text-align: center;
+
+    background: #111;
+
+    color: white;
+
+    padding: 25px;
+
+    margin-top: 50px;
+}
+
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .inicio {
+        min-height: 500px;
+
+        padding: 30px 15px;
+    }
+
+    .logo-principal {
+        width: 260px;
+    }
+
+    .inicio h2 {
+        font-size: 28px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+
+    .cadastro,
+    .pessoas {
+        width: 94%;
+
+        padding: 20px;
+    }
+
+    .acoes {
+        flex-direction: column;
+    }
+
+    .btn-cancelar,
+    .btn-salvar {
+        width: 100%;
+    }
+
+}
